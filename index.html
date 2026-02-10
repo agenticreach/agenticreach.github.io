@@ -9,179 +9,172 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a2e; line-height: 1.6; }
         
+        .lang-switch {
+            position: fixed; top: 1rem; right: 1rem; z-index: 100;
+            display: flex; gap: 0.5rem;
+        }
+        .lang-btn {
+            padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid rgba(255,255,255,0.3);
+            background: rgba(255,255,255,0.1); color: white; cursor: pointer; font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+        .lang-btn:hover, .lang-btn.active { background: #7c3aed; border-color: #7c3aed; }
+
         .hero {
             min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 2rem;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            text-align: center; padding: 2rem;
             background: linear-gradient(135deg, #0a0a23 0%, #1a1a3e 50%, #2d1b69 100%);
             color: white;
         }
-        .hero h1 {
-            font-size: clamp(2.5rem, 6vw, 4.5rem);
-            font-weight: 800;
-            margin-bottom: 1rem;
-            letter-spacing: -0.02em;
-        }
+        .hero h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 800; margin-bottom: 1rem; letter-spacing: -0.02em; }
         .hero .highlight { color: #7c3aed; }
-        .hero p {
-            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
-            max-width: 600px;
-            margin-bottom: 2.5rem;
-            opacity: 0.9;
-        }
+        .hero p { font-size: clamp(1.1rem, 2.5vw, 1.4rem); max-width: 600px; margin-bottom: 2.5rem; opacity: 0.9; }
         .cta-button {
-            display: inline-block;
-            padding: 1rem 2.5rem;
-            background: #7c3aed;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            font-size: 1.1rem;
-            font-weight: 600;
+            display: inline-block; padding: 1rem 2.5rem; background: #7c3aed; color: white;
+            text-decoration: none; border-radius: 8px; font-size: 1.1rem; font-weight: 600;
             transition: transform 0.2s, box-shadow 0.2s;
         }
-        .cta-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 30px rgba(124, 58, 237, 0.4);
-        }
+        .cta-button:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(124, 58, 237, 0.4); }
 
-        .services {
-            padding: 5rem 2rem;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-        .services h2 {
-            text-align: center;
-            font-size: 2.2rem;
-            margin-bottom: 3rem;
-        }
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-        }
-        .service-card {
-            padding: 2rem;
-            border-radius: 12px;
-            border: 1px solid #e5e7eb;
-            transition: box-shadow 0.2s;
-        }
+        .services { padding: 5rem 2rem; max-width: 1100px; margin: 0 auto; }
+        .services h2 { text-align: center; font-size: 2.2rem; margin-bottom: 3rem; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .service-card { padding: 2rem; border-radius: 12px; border: 1px solid #e5e7eb; transition: box-shadow 0.2s; }
         .service-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
         .service-card h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
         .service-card .price { color: #7c3aed; font-weight: 700; font-size: 1.1rem; margin-bottom: 0.5rem; }
         .service-card p { color: #6b7280; }
 
-        .why {
-            padding: 5rem 2rem;
-            background: #f9fafb;
-        }
-        .why-inner {
-            max-width: 800px;
-            margin: 0 auto;
-            text-align: center;
-        }
+        .why { padding: 5rem 2rem; background: #f9fafb; }
+        .why-inner { max-width: 800px; margin: 0 auto; text-align: center; }
         .why h2 { font-size: 2.2rem; margin-bottom: 2rem; }
-        .why-points {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1.5rem;
-            text-align: left;
-        }
+        .why-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; text-align: left; }
         .why-point { padding: 1.5rem; }
         .why-point .emoji { font-size: 2rem; margin-bottom: 0.5rem; }
         .why-point h4 { margin-bottom: 0.3rem; }
         .why-point p { color: #6b7280; font-size: 0.95rem; }
 
-        .contact {
-            padding: 5rem 2rem;
-            text-align: center;
-        }
+        .contact { padding: 5rem 2rem; text-align: center; }
         .contact h2 { font-size: 2.2rem; margin-bottom: 1rem; }
         .contact p { color: #6b7280; margin-bottom: 2rem; font-size: 1.1rem; }
-        .contact-email {
-            font-size: 1.3rem;
-            color: #7c3aed;
-            font-weight: 600;
-            text-decoration: none;
-        }
+        .contact-email { font-size: 1.3rem; color: #7c3aed; font-weight: 600; text-decoration: none; }
 
-        footer {
-            padding: 2rem;
-            text-align: center;
-            color: #9ca3af;
-            font-size: 0.9rem;
-            border-top: 1px solid #e5e7eb;
-        }
+        footer { padding: 2rem; text-align: center; color: #9ca3af; font-size: 0.9rem; border-top: 1px solid #e5e7eb; }
+
+        .lang-de { display: none; }
+        body.de .lang-en { display: none; }
+        body.de .lang-de { display: block; }
+        body.de .lang-de.inline { display: inline; }
+        body.de .lang-en.inline { display: none; }
     </style>
 </head>
 <body>
+    <div class="lang-switch">
+        <button class="lang-btn active" onclick="setLang('en')" id="btn-en">EN</button>
+        <button class="lang-btn" onclick="setLang('de')" id="btn-de">DE</button>
+    </div>
+
     <section class="hero">
-        <h1>Content that <span class="highlight">reaches</span>.</h1>
-        <p>AI-powered content creation for businesses that want to grow. Blog posts, social media, website copy — delivered fast, priced fair.</p>
-        <a href="mailto:hello@agenticreach.de" class="cta-button">Get Started →</a>
+        <h1>
+            <span class="lang-en">Content that <span class="highlight">reaches</span>.</span>
+            <span class="lang-de">Content der <span class="highlight">ankommt</span>.</span>
+        </h1>
+        <p class="lang-en">AI-powered content creation for businesses that want to grow. Blog posts, social media, website copy — delivered fast, priced fair.</p>
+        <p class="lang-de">KI-gestützte Content-Erstellung für Unternehmen die wachsen wollen. Blogartikel, Social Media, Website-Texte — schnell geliefert, fair bepreist.</p>
+        <a href="mailto:hello@agenticreach.de" class="cta-button">
+            <span class="lang-en inline">Get Started →</span>
+            <span class="lang-de inline">Jetzt starten →</span>
+        </a>
     </section>
 
     <section class="services">
-        <h2>Our Services</h2>
+        <h2>
+            <span class="lang-en">Our Services</span>
+            <span class="lang-de">Unsere Leistungen</span>
+        </h2>
         <div class="services-grid">
             <div class="service-card">
-                <h3>📝 Blog Posts</h3>
-                <div class="price">From €50/post</div>
-                <p>SEO-optimized articles that drive organic traffic. Research, writing, and formatting included.</p>
+                <h3>📝 <span class="lang-en">Blog Posts</span><span class="lang-de">Blogartikel</span></h3>
+                <div class="price"><span class="lang-en">From €50/post</span><span class="lang-de">Ab €50/Artikel</span></div>
+                <p class="lang-en">SEO-optimized articles that drive organic traffic. Research, writing, and formatting included.</p>
+                <p class="lang-de">SEO-optimierte Artikel die organischen Traffic bringen. Recherche, Text und Formatierung inklusive.</p>
             </div>
             <div class="service-card">
                 <h3>📱 Social Media</h3>
-                <div class="price">From €150/month</div>
-                <p>20 engaging posts per month for Instagram, LinkedIn, or X. Captions, hashtags, scheduling.</p>
+                <div class="price"><span class="lang-en">From €150/month</span><span class="lang-de">Ab €150/Monat</span></div>
+                <p class="lang-en">20 engaging posts per month for Instagram, LinkedIn, or X. Captions, hashtags, scheduling.</p>
+                <p class="lang-de">20 ansprechende Posts pro Monat für Instagram, LinkedIn oder X. Texte, Hashtags, Planung.</p>
             </div>
             <div class="service-card">
-                <h3>🌐 Website Copy</h3>
-                <div class="price">From €100/page</div>
-                <p>Landing pages, about pages, product descriptions. Copy that converts visitors into customers.</p>
+                <h3>🌐 <span class="lang-en">Website Copy</span><span class="lang-de">Website-Texte</span></h3>
+                <div class="price"><span class="lang-en">From €100/page</span><span class="lang-de">Ab €100/Seite</span></div>
+                <p class="lang-en">Landing pages, about pages, product descriptions. Copy that converts visitors into customers.</p>
+                <p class="lang-de">Landingpages, Über-uns-Seiten, Produktbeschreibungen. Texte die Besucher zu Kunden machen.</p>
             </div>
         </div>
     </section>
 
     <section class="why">
         <div class="why-inner">
-            <h2>Why AgenticReach?</h2>
+            <h2>
+                <span class="lang-en">Why AgenticReach?</span>
+                <span class="lang-de">Warum AgenticReach?</span>
+            </h2>
             <div class="why-points">
                 <div class="why-point">
                     <div class="emoji">⚡</div>
-                    <h4>Fast Delivery</h4>
-                    <p>Most orders delivered within 48 hours. No waiting weeks for your content.</p>
+                    <h4><span class="lang-en">Fast Delivery</span><span class="lang-de">Schnelle Lieferung</span></h4>
+                    <p class="lang-en">Most orders delivered within 48 hours. No waiting weeks for your content.</p>
+                    <p class="lang-de">Die meisten Aufträge innerhalb von 48 Stunden geliefert. Kein wochelanges Warten.</p>
                 </div>
                 <div class="why-point">
                     <div class="emoji">🎯</div>
                     <h4>SEO-First</h4>
-                    <p>Every piece is optimized for search engines from the ground up.</p>
+                    <p class="lang-en">Every piece is optimized for search engines from the ground up.</p>
+                    <p class="lang-de">Jeder Text ist von Grund auf für Suchmaschinen optimiert.</p>
                 </div>
                 <div class="why-point">
                     <div class="emoji">💰</div>
-                    <h4>Fair Pricing</h4>
-                    <p>Premium quality without the agency price tag. Transparent per-piece pricing.</p>
+                    <h4><span class="lang-en">Fair Pricing</span><span class="lang-de">Faire Preise</span></h4>
+                    <p class="lang-en">Premium quality without the agency price tag. Transparent per-piece pricing.</p>
+                    <p class="lang-de">Premium-Qualität ohne Agentur-Preise. Transparente Einzelpreise.</p>
                 </div>
                 <div class="why-point">
                     <div class="emoji">🔄</div>
-                    <h4>Unlimited Revisions</h4>
-                    <p>Not happy? We'll revise until you are. Your satisfaction is guaranteed.</p>
+                    <h4><span class="lang-en">Unlimited Revisions</span><span class="lang-de">Unbegrenzte Revisionen</span></h4>
+                    <p class="lang-en">Not happy? We'll revise until you are. Your satisfaction is guaranteed.</p>
+                    <p class="lang-de">Nicht zufrieden? Wir überarbeiten bis es passt. Zufriedenheit garantiert.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <section class="contact">
-        <h2>Ready to grow?</h2>
-        <p>Tell us what you need. We'll get back to you within 24 hours with a free quote.</p>
+        <h2>
+            <span class="lang-en">Ready to grow?</span>
+            <span class="lang-de">Bereit zu wachsen?</span>
+        </h2>
+        <p class="lang-en">Tell us what you need. We'll get back to you within 24 hours with a free quote.</p>
+        <p class="lang-de">Sag uns was du brauchst. Wir melden uns innerhalb von 24 Stunden mit einem kostenlosen Angebot.</p>
         <a href="mailto:hello@agenticreach.de" class="contact-email">hello@agenticreach.de</a>
     </section>
 
     <footer>
         <p>&copy; 2026 AgenticReach. All rights reserved.</p>
     </footer>
+
+    <script>
+        function setLang(lang) {
+            document.body.className = lang === 'de' ? 'de' : '';
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-de').classList.toggle('active', lang === 'de');
+            localStorage.setItem('lang', lang);
+        }
+        // Auto-detect or restore
+        const saved = localStorage.getItem('lang');
+        if (saved) setLang(saved);
+        else if (navigator.language.startsWith('de')) setLang('de');
+    </script>
 </body>
 </html>
